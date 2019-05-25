@@ -1,1 +1,8 @@
-Welcome to the StreamElements-Local-Cloudbot wiki!
+# StreamElements Local Cloudbot Wiki
+This is hopefully going to be a understandable guide, mostly usable for developers.<br><br>
+
+StreamElements Local Cloudbot is NOT an official extension to StreamElements.<br><br>
+
+The purpose of this software is to give you as the streamer on **twitch** (YouTube not supported) a powerful way to control your chat and your events on stream thru custom python scripts.<br><br>
+
+The whole software is built from the ground up thru Python which means that Python 3 may be used. Something like Streamlabs Chatbot is incredible but their project is built upon Iron-Python which is limited to Python 2. StreamElements Local Cloudbot is built with Python 3.7.3 which includes additional features from earlier versions such as asyncio.
