@@ -15,4 +15,4 @@ If it does, run `pip install -r requirements.txt` and wait for the packages to i
 11. Make sure that you save everything, close the window when finished. As well as the command window for the software.
 12. Rerun the software and hope for no errors.<br>
 To open the browser manager again, run `website.html` which can be found with the `.exe` and `.py`.<br>
-You are as well able open that window on any other machine. Just write the URL manually.
+You are as well able open that window up on any other machine. To do so, open up your console/cmd and type `ipconfig`, find your IPv4. This IP is what you have to write in your other machine, for example (192.168.1.7). You are as well required to write the port if you swapped from the default 80, like this: `192.168.1.7:PORT` (192.168.1.7:5500).
