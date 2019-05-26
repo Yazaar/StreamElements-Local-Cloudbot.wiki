@@ -10,5 +10,5 @@ The purpose of this software is to give you as the streamer on **twitch** (YouTu
 The whole software is built from the ground up thru Python which means that Python 3 may be used. Something like Streamlabs Chatbot is incredible but their project is built upon Iron-Python which is limited to Python 2. StreamElements Local Cloudbot is built with Python 3.7.3 which includes additional features from earlier versions such as asyncio.
 <br><br>
 There are 2 different ways to run this software:<br>
-**Method 1** (recommended) is to [use python 3.7.3](https://www.python.org/downloads/release/python-373/). This is recommended because of how you might have to install packages for different "extensions" to work.<br>
+**Method 1** (recommended) is to use [Python 3.7.3](https://www.python.org/downloads/release/python-373/). This is recommended because of how you might have to install packages for different "extensions" to work.<br>
 **Method 2** is to use the executable (.exe) but this might lead to issues, not official ones but a few scripts that you install might not be available for you to use because of unofficial python modules. Only if they are used in the main project or if they exist in the same direcory as the `_LSE.py`. Developers do hopefully make the `.exe` work but this is not a promise.
