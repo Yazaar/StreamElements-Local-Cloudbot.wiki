@@ -40,13 +40,13 @@ This is what `data` contains:
 ```C#
 Tick()
 ```
-This function occurs each time that there are no events to handle. Nothing fancy, just a function that runs regularly.
+This function occurs each time that there are no other functions to handle. Nothing fancy, just a function that runs regularly.
 <br><br>
 ## Event
 ```C#
 Event(data)
 ```
-This function occurs each time that an StreamElements or twitch event occurs.
+This function occurs each time that an StreamElements or twitch event takes place.
 <br><br>
 This is what `data` contains (found [here](https://developers.streamelements.com/endpoints/activities#activity-type)):
 ```
@@ -74,7 +74,7 @@ This is what `data` contains (found [here](https://developers.streamelements.com
 ```C#
 TestEvent(data)
 ```
-This function occurs each time that you generate a test event on StreamElements.
+This function occurs each time that you generate a test event from StreamElements.
 <br><br>
 ## Toggle
 ```C#
@@ -88,4 +88,4 @@ state is True (enabled) or False (disabled)
 ```C#
 CrossTalk(data)
 ```
-This function occurs whenever you send data between scripts as well as when you send data from HTML/JavaScript to a python script!
+This function occurs whenever you send data between scripts as well as whenever you send data from HTML/JavaScript to python script!
