@@ -6,6 +6,7 @@ Jump to specific function:
 * [Event](#event)
 * [TestEvent](#testevent)
 * [Toggle](#toggle)
+* [CrossTalk](#crosstalk)
 
 ## Execute
 ```C#
@@ -68,6 +69,7 @@ This is what `data` contains (found [here](https://developers.streamelements.com
     }
 }
 ```
+<br><br>
 ## TestEvent
 ```C#
 TestEvent(data)
@@ -81,3 +83,9 @@ Toggle(state)
 This function occurs whenever the user toggles the script on the website.
 <br><br>
 state is True (enabled) or False (disabled)
+<br><br>
+## CrossTalk
+```C#
+CrossTalk(data)
+```
+This function occurs whenever you send data between scripts as well as when you send data from HTML/JavaScript to a python script!
