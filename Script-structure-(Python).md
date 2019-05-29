@@ -1,4 +1,4 @@
-All scripts should contain one or a few of the following functions. They are called whenever a specific event occurs. All functions are optional! An example script should be installed on a fresh install.<br><br>
+All Python scripts should contain one or a few of the following functions. They are called whenever a specific event occurs. All functions are optional! An example script should be installed on a fresh install.<br><br>
 
 Jump to specific function:
 * [Execute](#execute)
@@ -89,3 +89,4 @@ state is True (enabled) or False (disabled)
 CrossTalk(data)
 ```
 This function occurs whenever you send data between scripts as well as whenever you send data from HTML/JavaScript to python script!
+What `data` contains depends on the user who sends the data.
