@@ -1,0 +1,9 @@
+### Traditional users:
++ [Home](https://github.com/Yazaar/StreamElements-Local-Cloudbot/wiki)
++ [Getting started](https://github.com/Yazaar/StreamElements-Local-Cloudbot/wiki/Getting-started)
++ [Install Scripts](https://github.com/Yazaar/StreamElements-Local-Cloudbot/wiki/Install-Scripts)
+### Developers:
++ [Script structure (Python)](https://github.com/Yazaar/StreamElements-Local-Cloudbot/wiki/Script-structure-(Python))
++ [Script structure (HTML)](https://github.com/Yazaar/StreamElements-Local-Cloudbot/wiki/Script-structure-(HTML))
++ [Communicate to StreamElements](https://github.com/Yazaar/StreamElements-Local-Cloudbot/wiki/Communicate-to-StreamElements)
++ [Communicate between scripts (Python, HTML JavaScript)](https://github.com/Yazaar/StreamElements-Local-Cloudbot/wiki/Communicate-between-scripts-(Python,-HTML-JavaScript))
