@@ -1,6 +1,6 @@
 ### This might look like a lot, but it is extremely detailed.
 1. Pick one of the methods which can be found on the home page, both are going to get downloaded but method 2 requires 1 extra setup process.
-2. [Download all required files]()
+2. [Download all required files](https://github.com/Yazaar/StreamElements-Local-Cloudbot/raw/master/download.zip)
 3. Unzip the project and place the folder wherever you would like, I would not recommend to remove any files.
 4. if you are goin to use the `.exe`, skip to step 7. Else, go ahead and install a supported python version. For example [Python 3.7.3](https://www.python.org/downloads/release/python-373/). NOT less than python 3.7.0! Make sure to check `automatic path variables`. 
 5. Open up your console/cmd and type `python --version`, make sure that it outputs the right version.<br>
