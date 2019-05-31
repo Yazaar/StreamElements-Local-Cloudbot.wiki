@@ -9,3 +9,15 @@ Lets assume that the socket is named sio (for socket-io). Look at the HTML/JavaS
 ```JavaScript
 sio.emit('CrossTalk', {'module':'example.test_LSE', 'data':SEND_YOUR_DATA})
 ```
+## Python (to Python)
+To communicate from a Python script to another, execute a post to the endpoint `/ScriptTalk`. It should look something like this:
+```C#
+requests.post('http://localhost:' + str(port) + '/ScriptTalk', json={'module':'example.test_LSE', 'data':YOUR_DATA})
+```
+You have to include `json=` with the shown structure. It has to include the keys `module` and `data`. The key `module` includes the script that you wish to communicate to in form of a string. The key `data` includes whatever that you wish to send to your script. Send a string, dict, list or whatever. Does not matter for the main program.<br>
+## HTML/JavaScript (to HTML/JavaScript)
+What you have to do to communicate between two HTML/JavaScripts is to use the socket endpoint `ScriptTalk`. Lets assume that your socket has the name sio (for socket-io). The emit should look something like this:
+```JavaScript
+sio.emit('ScriptTalk', {'event':'p-MyEventName', 'data':YOUR_DATA})
+```
+The key `event` have to start with p- (only offical events controls events without p-). The key `data` contains whatever that you wish to send to your other HTML/JavaScript file. Any structure that you wish to use (string, array, dict and so on).
