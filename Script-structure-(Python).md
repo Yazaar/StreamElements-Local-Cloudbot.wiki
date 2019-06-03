@@ -1,12 +1,24 @@
 All Python scripts should contain one or a few of the following functions. They are called whenever a specific event occurs. All functions are optional! An example script should be installed on a fresh install.<br><br>
 
 Jump to specific function:
+* [Initialize](#initialize)
 * [Execute](#execute)
 * [Tick](#tick)
 * [Event](#event)
 * [TestEvent](#testevent)
 * [Toggle](#toggle)
 * [CrossTalk](#crosstalk)
+
+## Initialize
+```C#
+Initialize(data)
+```
+This function runs each time that you load the script, data includes a dictionary which has 1 key for now, `port`. This is the server port, make sure to save it into a variable. Required to communicate to the main programs API.
+```
+{
+    "key":8080
+}
+```
 
 ## Execute
 ```C#
