@@ -27,5 +27,5 @@ requests.post('http://localhost:' + str(port) + '/StreamElementsAPI', json={'end
 ```
 ### HTML/JavaScript
 ```JavaScript
-sio.emit('StreamElementsAPI', {'endpoint':'kappa/v2/points/:channel/USERNAME_HERE/-100', 'options':{'type':'get', 'include_jwt':True, 'json'={'mode':'add', 'users':[{'username':'USERNAME','current':100},{'username':'USERNAME2','current':-100}]}}})
+sio.emit('StreamElementsAPI', {'endpoint':'kappa/v2/points/:channel/USERNAME_HERE/-100', 'options':{'type':'put', 'include_jwt':True, 'json'={'mode':'add', 'users':[{'username':'USERNAME','current':100},{'username':'USERNAME2','current':-100}]}}})
 ```
