@@ -8,6 +8,7 @@ Jump to specific function:
 * [TestEvent](#testevent)
 * [Toggle](#toggle)
 * [CrossTalk](#crosstalk)
+* [NewSettings](#newsettings)
 
 ## Initialize
 ```C#
@@ -100,5 +101,18 @@ state is True (enabled) or False (disabled)
 ```C#
 CrossTalk(data)
 ```
-This function occurs whenever you send data between scripts as well as whenever you send data from HTML/JavaScript to python script!
+This function occurs whenever you send data between scripts as well as whenever you send data from HTML/JavaScript to python script!<br>
 What `data` contains depends on the user who sends the data.
+<br><br>
+## NewSettings
+```C#
+NewSettings(data)
+```
+This function occurs whenever new settings are saved, but the script have to be specified inside of the `SettingsUI.json` file!<br>
+`data` contains fresh settings in form of a dictionary
+```
+{
+    "Variable1":"Hello Friend",
+    "Variable2":25
+}
+```
