@@ -20,12 +20,12 @@ requests.post('http://localhost:' + str(port) + '/StreamElementsAPI', json={'end
 sio.emit('StreamElementsAPI', {'endpoint':'kappa/v2/points/:channel/USERNAME_HERE/-100', 'options':{'type':'get', 'include_jwt':True, 'headers':{'Content-Type':'application/json'}}})
 ```
 ## Add or remove points from multiple users
-NOT YET IMPLEMENTED, BUT COMMING SOON!
 ### Python
+`mode` is `add` in this example, but you might as well want to use set, which is what it sounds like, set the points to the specified value.
 ```C#
-requests.post('http://localhost:' + str(port) + '/StreamElementsAPI', json={'endpoint':'kappa/v2/points/:channel', 'options':{'type':'put', 'include_jwt':True, 'json'={'mode':'add', 'users':[{'username':'USERNAME','current':100},{'username':'USERNAME','current':-100}]}}})
+requests.post('http://localhost:' + str(port) + '/StreamElementsAPI', json={'endpoint':'kappa/v2/points/:channel', 'options':{'type':'put', 'include_jwt':True, 'headers':{'Content-Type':'application/json'}, 'json':{'mode':'add', 'users':[{'username':'username1', 'current':500},{'username':'username2', 'current':500}]}}})
 ```
 ### HTML/JavaScript
 ```JavaScript
-sio.emit('StreamElementsAPI', {'endpoint':'kappa/v2/points/:channel/USERNAME_HERE/-100', 'options':{'type':'put', 'include_jwt':True, 'json'={'mode':'add', 'users':[{'username':'USERNAME','current':100},{'username':'USERNAME2','current':-100}]}}})
+sio.emit('StreamElementsAPI', {'endpoint':'kappa/v2/points/:channel', 'options':{'type':'put', 'headers':{'Content-Type':'application/json'}, 'include_jwt':true, 'json':{'mode':'add', 'users':[{'username':'yazaar','current':399},{'username':'yazaar1337','current':399}]}}})
 ```
