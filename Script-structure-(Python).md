@@ -14,10 +14,11 @@ Jump to specific function:
 ```C#
 Initialize(data)
 ```
-This function runs each time that you load the script, data includes a dictionary which has 1 key for now, `port`. This is the server port, make sure to save it into a variable. Required to communicate to the main programs API.
+This function runs each time that you load the script, data includes a dictionary which includes the keys `port` and `twitch_channel`. `port` is the server port, `twitch_channel` is the twitch channel that the TMI is listening on.
 ```
 {
-    "key":8080
+    "port":8080,
+    "twitch_channel":"SomeChannel"
 }
 ```
 
