@@ -12,16 +12,37 @@ Jump to specific function:
 
 ## Initialize
 ```C#
-Initialize(data)
+Initialize(data, EventData)
 ```
 This function runs each time that you load the script, data includes a dictionary which includes the keys `port` and `twitch_channel`. `port` is the server port, `twitch_channel` is the twitch channel that the TMI is listening on.
+<br><br>
+`data:`
 ```
 {
     "port":8080,
     "twitch_channel":"SomeChannel"
 }
 ```
-
+`EventData` includes a dictionary with 4 keys, each one of them can be used to execute commands fast and easy but the catch is that nothing is returned if you pass something with an error (the request is deleted silently without errors). You are not allowed to change, delete or add keys **(this dictionary is shared between all scripts... Do not ruin it)** but you are supposed to use the `.append` keyword on each key.<br>
+```
+{
+    'SendMessage':[],
+    'StreamElementsAPI':[],
+    'ScriptTalk':[],
+    'CrossTalk':[]
+}
+```
+Examples:
+```C#
+EventData['SendMessage'].append({'bot':'local', 'message':'Hello from EventData!'})
+EventData['StreamElementsAPI'].append({... ...})
+EventData['ScriptTalk'].append({... ...})
+EventData['CrossTalk'].append({... ...})
+```
+Each list should follow the same standard as a normal HTTP request.
+<br><br>
+`EventData:`
+<br><br>
 ## Execute
 ```C#
 Execute(data)
