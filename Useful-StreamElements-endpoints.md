@@ -4,6 +4,7 @@ You are not supposed to run the send message endpoint yourself, please use [the 
 ## List users in channel
 ### Python
 ```C#
+requests.get('https://tmi.twitch.tv/group/user/' + init_data['twitch_channel'] + '/chatters')
 requests.post('http://localhost:' + str(port) + '/StreamElementsAPI', json={'endpoint':'kappa/v2/users/channels', 'options':{'type':'get', 'include_jwt':True, 'headers':{'Content-Type':'application/json'}}})
 ```
 ### HTML/JavaScript
@@ -14,6 +15,7 @@ sio.emit('StreamElementsAPI', {'endpoint':'kappa/v2/users/channels', 'options':{
 ### Python
 ```C#
 requests.post('http://localhost:' + str(port) + '/StreamElementsAPI', json={'endpoint':'kappa/v2/points/:channel/USERNAME_HERE/100', 'options':{'type':'get', 'include_jwt':True, 'headers':{'Content-Type':'application/json'}}})
+EventData['StreamElementsAPI'].append({'endpoint':'kappa/v2/points/:channel/USERNAME_HERE/100', 'options':{'type':'get', 'include_jwt':True, 'headers':{'Content-Type':'application/json'}}})
 ```
 ### HTML/JavaScript
 ```JavaScript
