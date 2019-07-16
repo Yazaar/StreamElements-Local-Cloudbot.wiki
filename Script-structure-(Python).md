@@ -23,25 +23,18 @@ This function runs each time that you load the script, data includes a dictionar
     "twitch_channel":"SomeChannel"
 }
 ```
-`EventData` includes a dictionary with 4 keys, each one of them can be used to execute commands fast and easy but the catch is that nothing is returned if you pass something with an error (the request is deleted silently without errors). You are not allowed to change, delete or add keys **(this dictionary is shared between all scripts... Do not ruin it)** but you are supposed to use the `.append` keyword on each key.<br>
+`EventData` includes a custom class which can be used to trigger different events:<br>
+* Send twitch messages
+* Send data to the StreamElements API
+* Send data to other python scripts
+* Send data to HTML/JavaScript
 ```
-{
-    'SendMessage':[],
-    'StreamElementsAPI':[],
-    'ScriptTalk':[],
-    'CrossTalk':[]
-}
+EventData.SendMessage({}) # Twitch message
+EventData.StreamElementsAPI({}) # To the StreamElements API
+EventData.ScriptTalk({}) # To Python
+EventData.CrossTalk({}) # To HTML/JavaScript
 ```
-Examples:
-```C#
-EventData['SendMessage'].append({'bot':'local', 'message':'Hello from EventData!'})
-EventData['StreamElementsAPI'].append({... ...})
-EventData['ScriptTalk'].append({... ...})
-EventData['CrossTalk'].append({... ...})
-```
-Each list should follow the same standard as a normal HTTP request.
-<br><br>
-`EventData:`
+Each functions takes 1 argument and it follows the same standard as a normal HTTP request. (or socket)
 <br><br>
 ## Execute
 ```C#
