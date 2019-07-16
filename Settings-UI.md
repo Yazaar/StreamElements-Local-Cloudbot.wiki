@@ -21,11 +21,16 @@ The settings UI is built upon a `SettingsUI.json` file and should be found toget
             "tip":"Input a number",
             "max":10,
             "min":-10
+        },
+        "NameOfVariable4":{
+            "type":"dropdown",
+            "tip":"Awesome dropdown menu",
+            "choices":["this", "is", "a", "dropdown"]
         }
     }
 }
 ```
-The key `settings` contains a dictionary of all variables and the values for the variables are different HTML attributes. Tip is the only key that is not a input attribute, this is a text that is displayed above the input itself. [(All input types can be found here)](https://www.w3schools.com/html/html_form_input_types.asp) (input type checkbox is not working for now, fix comming next patch)
+The key `settings` contains a dictionary of all variables and the values for the variables are different HTML attributes. Tip is the only key that is not a input attribute, this is a text that is displayed above the input itself. [(All input types can be found here)](https://www.w3schools.com/html/html_form_input_types.asp) You are as well able to create a dropdown menu, take a look at the example above where `"type":"dropdown"`
 <br><br>
 The key `name` is the settings name, the strings value does not really matter but is displayed on the main screen (http://localhost:port). Make sure to give it a name that can be connected to your script.
 <br><br>
