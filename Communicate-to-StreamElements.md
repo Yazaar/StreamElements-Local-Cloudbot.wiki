@@ -10,7 +10,7 @@ requests.post('http://localhost:' + str(port) + '/StreamElementsAPI', json={'end
 The request above returns data to you but it is slow. A solution to this is to use **method 2** which is to use `EventData` and this variable is passed thru the `Initialize` function (second argument). The downside with this method is that the request is queued and not executed on demand, your script keeps on going without waiting for it to happend. But method 1 waits until the API execution is finished and gives you the response back. The structure of `EventData['StreamElementsAPI']` (and the others) should be identical to a traditional HTTP request.<br>
 Example:
 ```C#
-EventData['StreamElementsAPI'].append({'endpoint':'kappa/v2/points/:channel/yazaar/200', 'options':{'type':'put', 'include_jwt':True, 'headers':{'Content-Type':'application/json'}}})
+EventData.StreamElementsAPI({'endpoint':'kappa/v2/points/:channel/yazaar/200', 'options':{'type':'put', 'include_jwt':True, 'headers':{'Content-Type':'application/json'}}})
 ```
 ## HTML/JavaScript
 Each HTML/JavaScript project should be connected to the main programs socket to unlock the possibility to communicate to the StreamElements API. Look thru the HTML/JavaScript structure for a good sense about how this can be done.
