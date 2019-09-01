@@ -1,4 +1,4 @@
-The settings UI is built upon a `SettingsUI.json` (capitalized S) file and should be found together with your `_LSE.py` files. Check the preinstalled script or find it [here](https://github.com/Yazaar/StreamElements-Local-Cloudbot/tree/master/source/extensions) if deleted (probably). Here is the structure:
+The settings UI is built upon a `SettingsUI.json` file and should be found together with your `_LSE.py` files. Check the preinstalled script or find it [here](https://github.com/Yazaar/StreamElements-Local-Cloudbot/tree/master/source/extensions) if deleted (probably). Here is the structure:
 ```
 {
     "name":"example test",
