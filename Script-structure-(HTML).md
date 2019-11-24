@@ -29,16 +29,16 @@ Basic template:
             console.log('RIP')
         })
 
-        // All StreamElements test events are sent thru this event 
+        // All StreamElements test events are sent through this event 
         s.on('StreamElementsTestEvent', (data) => {
             console.log(data)
         })
-        // All StreamElements events are sent thru this event 
+        // All StreamElements events are sent through this event 
         s.on('StreamElementsEvent', (data) => {
             console.log(data)
         })
 
-        // when someone sends data sends data thru a custom event (all "p-" events are "private", not created by the main program) 
+        // when someone sends data sends data through a custom event (all "p-" events are "private", not created by the main program) 
         s.on('p-ExampleEvent', (data) => {
             console.log(data)
         })
