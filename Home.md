@@ -3,7 +3,7 @@
 <br><br>
 This is hopefully going to be a understandable guide, mostly usable for developers.
 <br><br>
-StreamElements Local Cloudbot is NOT an official extension to StreamElements.
+StreamElements Local Cloudbot is NOT an official extension of StreamElements.
 <br><br>
 You are able to find multiple pages to the right which gives you deep insiders about how everything works but read everything on this page before proceeding.
 <br><br>
