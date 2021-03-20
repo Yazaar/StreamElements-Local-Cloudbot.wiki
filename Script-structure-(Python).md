@@ -14,9 +14,9 @@ Jump to specific function:
 ```C#
 Initialize(data, EventData)
 ```
-This function runs each time that you load the script, data includes a dictionary which includes the keys `port` and `twitch_channel`. `port` is the server port, `twitch_channel` is the twitch channel that the TMI is listening on.
+This function runs each time that you load the script, data includes a dictionary which includes the keys `port` and `twitch_channel`. `port` is the server port, `twitch_channel` is the twitch channel that the TMI is listening on (this is now fully replaced with `EventData` but will not be removed).
 <br><br>
-`data:`
+`data:` (REPLACED WITH `EventData`)
 ```
 {
     "port":8080,
@@ -33,6 +33,11 @@ EventData.SendMessage({}) # Twitch message
 EventData.StreamElementsAPI({}) # To the StreamElements API
 EventData.ScriptTalk({}) # To Python
 EventData.CrossTalk({}) # To HTML/JavaScript
+
+EventData.twitchChannel # Returns the connected twitch channel
+EventData.twitchBotName # Returns the name of the connected twitch bot
+EventData.port # Returns the port of the server
+EventData.serverPort # Returns the port of the server (yep same as the above)
 ```
 Each functions takes 1 argument and it follows the same standard as a normal HTTP request. (or socket)
 <br><br>
