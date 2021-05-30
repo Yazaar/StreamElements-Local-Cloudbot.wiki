@@ -20,7 +20,7 @@ Enable virtualenv (windows, powershell): `LSE\Scripts\activate.ps1`
 
 7. Open up your console/cmd inside of the downloaded project, using `dir *.txt` should output "requirements.txt".
 **Make sure to enable your environment if you use one**
-If it does, run `pip install -r requirements.txt` (or pip3.8 etc) and wait for the packages to install.
+If it does, run `python -m pip install -r requirements.txt` (or pip3.8 etc) and wait for the packages to install.
 
 8. Run the `.exe` (method 1) or the `.py` (method 2, **enable your environment if you use one**)
 
