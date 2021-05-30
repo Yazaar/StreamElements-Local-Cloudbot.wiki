@@ -12,15 +12,15 @@ Else, go ahead and install a supported python version. For example [Python 3.8.7
 
 6. Run `python -m pip install --upgrade pip` (do not change pip even though it was wrong in the last step) to run an update.
 
-7. I would recommend using something like virtualenv (for a python environment) but this is no requirement
-Install virtualenv: `python -m pip install virtualenv`
-Create virtualenv: `virtualenv LSE` (run inside of the LSE project folder)
-Enable virtualenv (windows, cmd): `LSE\Scripts\activate.bat`
+7. I would recommend using something like virtualenv (for a python environment) but this is no requirement<br>
+Install virtualenv: `python -m pip install virtualenv`<br>
+Create virtualenv: `virtualenv LSE` (run inside of the LSE project folder)<br>
+Enable virtualenv (windows, cmd): `LSE\Scripts\activate.bat`<br>
 Enable virtualenv (windows, powershell): `LSE\Scripts\activate.ps1`
 
-7. Open up your console/cmd inside of the downloaded project, using `dir *.txt` should output "requirements.txt".
-**Make sure to enable your environment if you use one**
-If it does, run `python -m pip install -r requirements.txt` (or pip3.8 etc) and wait for the packages to install.
+7. Open up your console/cmd inside of the downloaded project, using `dir *.txt` should output "requirements.txt".<br>
+**Make sure to enable your environment if you use one**<br>
+Run `python -m pip install -r requirements.txt` and wait for the packages to install.
 
 8. Run the `.exe` (method 1) or the `.py` (method 2, **enable your environment if you use one**)
 
