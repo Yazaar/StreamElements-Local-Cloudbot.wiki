@@ -29,4 +29,4 @@ Run `python -m pip install -r requirements.txt` in a console , command prompt/CM
 
 You are as well able to open up that window on any other device. To do so, open up your console/cmd and type `ipconfig` (for windows), find your IPv4. This IP is what you have to write in on your other devices browser, for example (192.168.1.7). You are as well required to write the port if you swapped from the default 80, like this: `192.168.1.7:PORT` (192.168.1.7:5500).
 
-Feel free to join my [discord](https://discord.gg/YTDnJUe) and send me a Discord DM (Yazaar#1779) if you have any questions, do as well look through the rest of this wiki :)
+Feel free to join my [discord](https://discord.gg/YTDnJUe) and send me a Discord DM (Yazaar#9093) if you have any questions, do as well look through the rest of this wiki :)
