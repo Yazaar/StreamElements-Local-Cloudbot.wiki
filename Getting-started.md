@@ -25,7 +25,7 @@ Run `python -m pip install -r requirements.txt` in a console , command prompt/CM
 
 9. Should say that an update is required. Follow the instructions (hit y then enter).
 
-10. Wait for LSE to start, it should type out a website address. Something like http://localhost:80 (or an IP like 192.168.1.15 instead of localhost depending on the operative system). Write it in your browser or run `website.html` which can be found next to the `.exe` and `.py`.
+10. Wait for LSE to start, it should type out a website address. Something like http://localhost:80 (or an IP like 192.168.1.15 instead of localhost depending on the operative system). Write it in your browser or run `website.html` which can be found next to the `.py`.
 
 11. Scroll down to setup and connect Twitch, Discord and StreamElements. Then install scripts by adding them to the `Extensions` folder. Hit "Reload" to reload all extensions and they should appear. Click on each extension and bind to a Twitch, Discord and/or StreamElements!
 
