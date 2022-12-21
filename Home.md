@@ -1,7 +1,6 @@
 # StreamElements Local Cloudbot Wiki
-### I am not a verified developer. Your computer might not like the software, but click advanced and run anyways if using the exe. Or install python to run the `.py` without any problems.
-<br><br>
-This is hopefully going to be an understandable guide, mostly useful for developers.
+<br>
+This is hopefully going to be an understandable guide, mostly useful for developers but also for installation guide for regular users.
 <br><br>
 StreamElements Local Cloudbot is NOT an official extension of StreamElements.
 <br><br>
