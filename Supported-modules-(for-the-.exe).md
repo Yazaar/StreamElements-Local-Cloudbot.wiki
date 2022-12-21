@@ -1,2 +1,0 @@
-* All standard modules for python 3 ([list can be found here](https://docs.python.org/3/library/))
-* All modules used in the main project, I am never going to remove support for already imported modules. (except if I have to!) But the list might get larger. Edit the LocalStreamElements.py file and check for module support.
