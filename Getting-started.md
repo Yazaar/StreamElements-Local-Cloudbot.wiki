@@ -29,7 +29,7 @@ Run `python -m pip install -r requirements.txt` in a console , command prompt/CM
 
 11. Wait for LSE to start, it should type out a website address. Something like http://localhost:80 (or an IP like 192.168.1.15 instead of localhost depending on the operative system). Write it in your browser or run `website.html` which can be found next to the `.exe` and `.py`.
 
-12. Scroll down to setup and write down all Twitch and StreamElements related credentials required to launch all services. After typing and hitting save for each box hit restart on Twitch and StreamElements. Should see something like `[Chat] Connected to twitch chat USERNAME` and `[StreamElements] Authenticated!` if all credentials are correct.
+12. Scroll down to setup and connect Twitch, Discord and StreamElements. Then install scripts by adding them to the `Extensions` folder. Hit "Reload" to reload all extensions and they should appear. Click on each extension and bind to a Twitch, Discord and/or StreamElements!
 
 You are as well able to open up that window on any other device. To do so, open up your console/cmd and type `ipconfig` (for windows), find your IPv4. This IP is what you have to write in on your other devices browser, for example (192.168.1.7). You are as well required to write the port if you swapped from the default 80, like this: `192.168.1.7:PORT` (192.168.1.7:5500).
 
