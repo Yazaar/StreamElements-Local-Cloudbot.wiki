@@ -3,12 +3,11 @@
 
 2. [Download by right-clicking this link and save as](https://raw.githubusercontent.com/Yazaar/StreamElements-Local-Cloudbot/master/source/LocalStreamElements.py). Place in a folder in which you would like to keep the project.
 
-3. if you are going to use the `.exe`, skip to step 8 (not recommended).
-Else, go ahead and install a supported python version. For example [Python 3.11.1](https://www.python.org/downloads/release/python-3111/). Would not recommend using old versions of python, but if you have one installed feel free to try. Make sure to check `automatic path variables` during install.
+3. Install a supported python version. For example [Python 3.11.1](https://www.python.org/downloads/release/python-3111/). Would not recommend using old versions of python, but if you have one installed feel free to try. Make sure to check `automatic path variables` during install.
 
-4. Open up your console/cmd and type `python --version`, make sure that it outputs the right version.
+4. Open up your console/cmd and type `python --version`. Make sure that it outputs the right version.
 
-5. Run `python -m pip install --upgrade pip` (do not change pip even though it was wrong in the last step) to run an update.
+5. Run `python -m pip install --upgrade pip`.
 
 6. I would recommend using something like virtualenv (for a python environment) but this is no requirement<br>
 Install virtualenv: `python -m pip install virtualenv`<br>
@@ -18,15 +17,13 @@ Enable virtualenv (windows, powershell): `LSE\Scripts\activate.ps1`
 
 7. Open up your console/cmd inside of the downloaded project, using `dir *.txt` should output "requirements.txt".<br>
 **Make sure to enable your environment if you use one**<br>
-Rightclick the [following link and hit save as](https://raw.githubusercontent.com/Yazaar/StreamElements-Local-Cloudbot/master/source/requirements.txt). Place the file right next to the downloaded Python file.<br>
-Run `python -m pip install -r requirements.txt` in a console, command prompt/CMD, or similar. Make sure the current directory is the same as the text file. Wait for the packages to install.
+Rightclick the [following link and hit save as](https://raw.githubusercontent.com/Yazaar/StreamElements-Local-Cloudbot/master/source/requirements.txt).
+Run `python -m pip install -r requirements.txt` in a console , command prompt/CMD, or similar. Make sure the current directory is the same as the text file. Wait for the packages to install.
 
-8. Download the required files and place them in the same folder (right-click each and save as):<br>
+8. Download the required file and place in the folder which you would like to keep the application (right-click and hit save as):<br>
 [Download this python file](https://github.com/Yazaar/StreamElements-Local-Cloudbot/raw/master/source/LocalStreamElements.py)<br>
-[Download this Windows executable if you wish to use it](https://github.com/Yazaar/StreamElements-Local-Cloudbot/raw/master/bin/Windows.exe)
 
-9. Run the Python file by `python LocalStreamElements.py`<br>
-or the executable for Windows by double-clicking it
+9. Run the Python file by `python LocalStreamElements.py`
 
 10. Should say that an update is required. Follow the instructions (hit y then enter).
 
