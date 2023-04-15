@@ -21,7 +21,6 @@ cooldownManager.setUserCooldown('yazaar', 60)
 # Returns {'status':'Error', 'message':'The duration can not be negative or zero...'} if the duration is too small
 
 # Check for global cooldown
-# args:                            user
 cooldownManager.onGlobalCooldown()
 # Returns True if on global cooldown
 # Returns False if on no global cooldown
