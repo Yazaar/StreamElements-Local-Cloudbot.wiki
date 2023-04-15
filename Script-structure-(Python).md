@@ -1,138 +1,167 @@
+# LSE Python script structure
 All Python scripts should contain one or a few of the following functions. They are called whenever a specific event occurs. All functions are optional! An example script should be installed on a fresh install.<br><br>
 
-Jump to specific function:
-* [Initialize](#initialize)
-* [Execute](#execute)
-* [Tick](#tick)
-* [Event](#event)
-* [TestEvent](#testevent)
-* [Toggle](#toggle)
-* [CrossTalk](#crosstalk)
-* [NewSettings](#newsettings)
+## Data types
+To define the data types of the function's arguments you may import `App.py` within `dependencies.modules`. This file includes:
+* Templates: Includes data types for all function arguments
+* Errors: Includes errors that may occur during the runtime of the script, while calling LSE methods of Twitch, StreamElements, or Discord
+* Tools: Useful objects which can be used to manage the script (such as CooldownManager)
 
-## Initialize
-```C#
-Initialize(data, EventData)
+```python
+from dependencies.modules.App import Templates
 ```
-This function runs each time that you load the script, data includes a dictionary which includes the keys `port` and `twitch_channel`. `port` is the server port, `twitch_channel` is the twitch channel that the TMI is listening on (this is now fully replaced with `EventData` but will not be removed).
-<br><br>
-`data:` (REPLACED WITH `EventData`)
-```
-{
-    "port":8080,
-    "twitch_channel":"SomeChannel"
-}
-```
-`EventData` includes a custom class which can be used to trigger different events:<br>
-* Send twitch messages
-* Send data to the StreamElements API
-* Send data to other python scripts
-* Send data to HTML/JavaScript
-```
-EventData.SendMessage({}) # Twitch message
-EventData.StreamElementsAPI({}) # To the StreamElements API
-EventData.ScriptTalk({}) # To Python
-EventData.CrossTalk({}) # To HTML/JavaScript
 
-EventData.twitchChannel # Returns the connected twitch channel
-EventData.twitchBotName # Returns the name of the connected twitch bot
-EventData.port # Returns the port of the server
-EventData.serverPort # Returns the port of the server (yep same as the above)
+## General functions:
+* [initialize](#initialize)
+* [tick](#tick)
+* [toggle](#toggle)
+* [newSettings](#newSettings)
+* [crossTalk](#crossTalk)
+* [webhook](#webhook)
+
+## Twitch functions:
+* [twitchMessage](#twitchMessage)
+
+## StreamElements functions:
+* [streamElementsEvent](#event)
+* [streamElementsTestEvent](#testevent)
+
+## Discord functions:
+* [discordMessage](#discordMessage)
+* [discordMessageDeleted](#discordMessageDeleted)
+* [discordMessageEdited](#discordMessageEdited)
+* [discordMessageNewReaction](#discordMessageNewReaction)
+* [discordMessageRemovedReaction](#discordMessageRemovedReaction)
+* [discordMessageReactionsCleared](#discordMessageReactionsCleared)
+* [discordMessageReactionEmojiCleared](#discordMessageReactionEmojiCleared)
+* [discordMemberJoined](#discordMemberJoined)
+* [discordMemberRemoved](#discordMemberRemoved)
+* [discordMemberUpdated](#discordMemberUpdated)
+* [discordMemberBanned](#discordMemberBanned)
+* [discordMemberUnbanned](#discordMemberUnbanned)
+* [discordGuildJoined](#discordGuildJoined)
+* [discordGuildRemoved](#discordGuildRemoved)
+* [discordVoiceStateUpdate](#discordVoiceStateUpdate)
+
+## initialize
+```ruby
+async def initialize(data : Templates.Initialize)
 ```
-Each functions takes 1 argument and it follows the same standard as a normal HTTP request. (or socket)
-<br><br>
-## Execute
-```C#
-Execute(data)
+
+## tick
+```ruby
+async def tick(data : Templates.Tick)
 ```
-This function occurs for each chat message.
-<br><br>
-This is what `data` contains:
+
+## toggle
+```ruby
+async def toggle(data : Templates.Toggle)
 ```
-{
-    "raw": "@badge-info=;badges=broadcaster/1,bits-charity/1;color=#9ACD32;display-name=Yazaar;emotes=64138:18-26;flags=;id=528edb99-9b26-4559-be38-5cdfdadfe931;mod=0;room-id=64242999;subscriber=0;tmi-sent-ts=1558820533444;turbo=0;user-id=64242999;user-type= :yazaar!yazaar@yazaar.tmi.twitch.tv PRIVMSG #yazaar :test message here SeemsGood",
-    "badges": {
-        "broadcaster": "1",
-        "bits-charity": "1"
-    },
-    "message": "test message here SeemsGood",
-    "moderator": true,
-    "subscriber": false,
-    "turbo": true,
-    "name": "Yazaar",
-    "room": "64242999",
-    "id": "528edb99-9b26-4559-be38-5cdfdadfe931",
-    "utc-timestamp": "2019-05-25 21:42:13",
-    "emotes": {
-        "64138": ["18-26"]
-    }
-}
+
+## newSettings
+```ruby
+async def newSettings(data : Templates.Settings)
 ```
-<br><br>
-## Tick
-```C#
-Tick()
+
+## crossTalk
+```ruby
+async def crossTalk(data : Templates.CrossTalk)
 ```
-This function occurs each time that there are no other functions to handle. Nothing fancy, just a function that runs regularly.
-<br><br>
-## Event
-```C#
-Event(data)
+
+## webhook
+```ruby
+async def webhook(data : Templates.Webhook)
 ```
-This function occurs each time that an StreamElements or twitch event takes place.
-<br><br>
-This is what `data` contains (found [here](https://developers.streamelements.com/endpoints/activities#activity-type)):
+
+
+## twitchMessage
+```ruby
+async def twitchMessage(data : Templates.TwitchMessage)
 ```
-{
-    channel: Number;
-    type: String;
-    provider: String;
-    providerId: String;
-    createdAt: Date;
-    flagged: Boolean;
-    data: {
-        username: String;
-        tier: String;
-        currency: String;
-        amount: Number
-        message: String;
-        avatar: String;
-        sender: String;
-        gifted: Boolean;
-    }
-}
+
+
+## streamElementsEvent
+```ruby
+async def streamElementsEvent(data : Templates.StreamElementsGenericEvent)
 ```
-<br><br>
-## TestEvent
-```C#
-TestEvent(data)
+
+## streamElementsTestEvent
+```ruby
+async def streamElementsTestEvent(data : Templates.StreamElementsGenericEvent)
 ```
-This function occurs each time that you generate a test event from StreamElements.
-<br><br>
-## Toggle
-```C#
-Toggle(state)
+
+
+## discordMessage
+```ruby
+async def discordMessage(data : Templates.DiscordMessage)
 ```
-This function occurs whenever the user toggles the script on the website.
-<br><br>
-state is True (enabled) or False (disabled)
-<br><br>
-## CrossTalk
-```C#
-CrossTalk(data)
+
+## discordMessageDeleted
+```ruby
+async def discordMessageDeleted(data : Templates.DiscordMessageDeleted)
 ```
-This function occurs whenever you send data between scripts as well as whenever you send data from HTML/JavaScript to python script!<br>
-What `data` contains depends on the user who sends the data.
-<br><br>
-## NewSettings
-```C#
-NewSettings(data)
+
+## discordMessageEdited
+```ruby
+async def discordMessageEdited(data : Templates.DiscordMessageEdited)
 ```
-This function occurs whenever new settings are saved, but the script have to be specified inside of the `SettingsUI.json` file!<br>
-`data` contains fresh settings in form of a dictionary
+
+## discordMessageNewReaction
+```ruby
+async def discordMessageNewReaction(data : Templates.DiscordMessageNewReaction)
 ```
-{
-    "Variable1":"Hello Friend",
-    "Variable2":25
-}
+
+## discordMessageRemovedReaction
+```ruby
+async def discordMessageRemovedReaction(data : Templates.DiscordMessageRemovedReaction)
+```
+
+## discordMessageReactionsCleared
+```ruby
+async def discordMessageReactionsCleared(data : Templates.DiscordMessageReactionsCleared)
+```
+
+## discordMessageReactionEmojiCleared
+```ruby
+async def discordMessageReactionEmojiCleared(data : Templates.DiscordMessageReactionEmojiCleared)
+```
+
+## discordMemberJoined
+```ruby
+async def discordMemberJoined(data : Templates.DiscordMemberJoined)
+```
+
+## discordMemberRemoved
+```ruby
+async def discordMemberRemoved(data : Templates.DiscordMemberRemoved)
+```
+
+## discordMemberUpdated
+```ruby
+async def discordMemberUpdated(data : Templates.DiscordMemberUpdated)
+```
+
+## discordMemberBanned
+```ruby
+async def discordMemberBanned(data : Templates.DiscordMemberBanned)
+```
+
+## discordMemberUnbanned
+```ruby
+async def discordMemberUnbanned(data : Templates.DiscordMemberUnbanned)
+```
+
+## discordGuildJoined
+```ruby
+async def discordGuildJoined(data : Templates.DiscordGuildJoined)
+```
+
+## discordGuildRemoved
+```ruby
+async def discordGuildRemoved(data : Templates.DiscordGuildRemoved)
+```
+
+## discordVoiceStateUpdate
+```ruby
+async def discordVoiceStateUpdate(data : Templates.DiscordVoiceStateUpdate)
 ```
